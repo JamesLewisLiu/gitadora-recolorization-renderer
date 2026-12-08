@@ -1,0 +1,21 @@
+# Build outputs and local settings
+*.exe
+*.dll
+*.pdb
+bin/
+obj/
+ffmpeg-path.txt
+language.txt
+
+# Local game data and exports
+data/
+product/
+contents/
+*.bin
+*.va3
+*.ifs
+*.mp4
+*.avi
+*.wav
+*.part*
+*.log

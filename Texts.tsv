@@ -1,0 +1,92 @@
+# key	ja	en	ko	zh-Hans	zh-Hant
+gameData	ゲームデータ	Game data	게임 데이터	游戏数据	遊戲資料
+browse	フォルダーを選択…	Choose folder…	폴더 선택…	选择目录…	選擇資料夾…
+language	言語	Language	언어	语言	語言
+settings	演出設定	Performance settings	연출 설정	演出设置	演出設定
+instrument	機種	Instrument	기종	机种	機種
+threshold	Skill のしきい値	Skill threshold	Skill 기준점	Skill 门槛	Skill 門檻
+character	キャラクター	Character	캐릭터	人物	角色
+characterNumber	キャラクター {0:00}	Character {0:00}	캐릭터 {0:00}	人物 {0:00}	角色 {0:00}
+hold	表示時間	Hold duration	표시 시간	停留方式	停留時間
+autoContinue	自動で進む	Continue automatically	자동으로 계속	自动继续	自動繼續
+originalTimeout	ゲームの制限時間まで	Until the game timeout	게임 제한 시간까지	停留到游戏超时	停留至遊戲逾時
+resolution	書き出し解像度	Export resolution	내보내기 해상도	导出分辨率	匯出解析度
+custom	カスタム	Custom	사용자 지정	自定义	自訂
+customWidth	カスタム幅	Custom width	사용자 지정 너비	自定义宽度	自訂寬度
+customHeight	カスタム高さ	Custom height	사용자 지정 높이	自定义高度	自訂高度
+exportFormat	書き出し形式	Export format	내보내기 형식	导出格式	匯出格式
+autoMp4	MP4（自動）	MP4 (automatic)	MP4 (자동)	MP4（自动）	MP4（自動）
+windowsMp4	MP4（Windows 標準）	MP4 (Windows native)	MP4 (Windows 기본)	MP4（Windows 原生）	MP4（Windows 原生）
+ffmpegPath	FFmpeg のパス	FFmpeg path	FFmpeg 경로	FFmpeg 路径	FFmpeg 路徑
+choose	選択…	Choose…	선택…	选择…	選擇…
+chooseFfmpeg	FFmpeg を選択	Choose FFmpeg	FFmpeg 선택	选择 FFmpeg	選擇 FFmpeg
+exportMp4	MP4 を書き出す（音声付き）…	Export MP4 with audio…	MP4 내보내기 (오디오 포함)…	导出 MP4（含音效）…	匯出 MP4（含音效）…
+exportAvi	AVI を書き出す（音声付き）…	Export AVI with audio…	AVI 내보내기 (오디오 포함)…	导出 AVI（含音效）…	匯出 AVI（含音效）…
+exportRainbowBackground	8500 の背景画像を保存…	Export 8500 background PNGs…	8500 배경 PNG 내보내기…	导出 8500 背景 PNG…	匯出 8500 背景 PNG…
+saveRainbowFolder	8500 の背景画像の保存先を選択	Choose where to save the 8500 background PNGs	8500 배경 PNG 저장 폴더 선택	选择 8500 背景 PNG 的保存位置	選擇 8500 背景 PNG 的儲存位置
+exportingRainbowBackground	8500 の背景画像を保存しています…	Exporting 8500 background PNGs…	8500 배경 PNG를 내보내는 중…	正在导出 8500 背景 PNG…	正在匯出 8500 背景 PNG…
+missingRainbowArtwork	8500 の背景または文字素材が見つかりません。	The 8500 background or lettering assets are missing.	8500 배경 또는 글자 리소스가 없습니다.	缺少 8500 的背景或字样素材。	缺少 8500 的背景或字樣素材。
+play	再生	Play	재생	播放	播放
+pause	一時停止	Pause	일시 정지	暂停	暫停
+restart	最初から	Replay	다시 재생	重播	重播
+selectData	Re:EVOLVE 以降の GITADORA ゲームデータを選択してください。	Choose GITADORA game data from Re:EVOLVE onward.	Re:EVOLVE 이후의 GITADORA 게임 데이터를 선택하세요.	请选择从 Re:EVOLVE 开始的 GITADORA 游戏数据目录。	請選擇 Re:EVOLVE 起的 GITADORA 遊戲資料夾。
+folderTitle	GITADORA ゲームデータを選択	Choose GITADORA game data	GITADORA 게임 데이터 선택	选择 GITADORA 游戏数据目录	選擇 GITADORA 遊戲資料夾
+folderChoose	フォルダーを選択	Select folder	폴더 선택	选择文件夹	選擇資料夾
+folderFailed	フォルダー選択を開けません · {0}	Could not open the folder picker · {0}	폴더 선택 창을 열 수 없습니다 · {0}	打开目录选择器失败 · {0}	無法開啟資料夾選擇器 · {0}
+ffmpegFilter	FFmpeg (ffmpeg.exe)|ffmpeg.exe|実行ファイル (*.exe)|*.exe	FFmpeg (ffmpeg.exe)|ffmpeg.exe|Programs (*.exe)|*.exe	FFmpeg (ffmpeg.exe)|ffmpeg.exe|프로그램 (*.exe)|*.exe	FFmpeg (ffmpeg.exe)|ffmpeg.exe|程序 (*.exe)|*.exe	FFmpeg (ffmpeg.exe)|ffmpeg.exe|程式 (*.exe)|*.exe
+ffmpegSession	FFmpeg を選択しました。この設定は現在のセッションでのみ有効です。	FFmpeg selected. The path applies to this session only.	FFmpeg를 선택했습니다. 이 경로는 현재 실행에만 적용됩니다.	FFmpeg 已选中，路径设置仅用于本次运行。	已選擇 FFmpeg，路徑設定僅適用於本次執行。
+languageSession	言語の選択は現在のセッションでのみ有効です。	The selected language applies to this session only.	선택한 언어는 현재 실행에만 적용됩니다.	语言设置仅用于本次运行。	語言設定僅適用於本次執行。
+loading	AEP、画像、音声を読み込み中…	Loading animation, textures, and audio…	애니메이션, 텍스처 및 오디오 불러오는 중…	正在读取游戏的 AEP、贴图和音效…	正在讀取遊戲的 AEP、貼圖與音效…
+loaded	{0} の Skill 色変更演出を読み込みました。	Loaded the {0} Skill color-change performance.	{0}의 Skill 색상 변경 연출을 불러왔습니다.	已载入 {0} 的 Skill 换色演出。	已載入 {0} 的 Skill 換色演出。
+loadFailed	読み込みに失敗しました · {0}	Could not load game data · {0}	게임 데이터를 불러오지 못했습니다 · {0}	读取失败 · {0}	讀取失敗 · {0}
+soundFailed	音声を読み込めません · {0}	Could not load audio · {0}	오디오를 불러오지 못했습니다 · {0}	读取音效失败 · {0}	無法讀取音效 · {0}
+audioDeviceFailed	オーディオデバイスを開けません · {0}	Could not open the audio device · {0}	오디오 장치를 열 수 없습니다 · {0}	无法打开音频设备 · {0}	無法開啟音訊裝置 · {0}
+aviEncoder	MJPEG / PCM ステレオ	MJPEG / stereo PCM	MJPEG / PCM 스테레오	MJPEG / PCM 立体声	MJPEG / PCM 立體聲
+windowsEncoder	Windows H.264 / AAC ステレオ	Windows H.264 / stereo AAC	Windows H.264 / AAC 스테레오	Windows H.264 / AAC 立体声	Windows H.264 / AAC 立體聲
+ffmpegEncoder	FFmpeg H.264 / AAC ステレオ	FFmpeg H.264 / stereo AAC	FFmpeg H.264 / AAC 스테레오	FFmpeg H.264 / AAC 立体声	FFmpeg H.264 / AAC 立體聲
+exportInfo	{0} × {1} · 60 fps · {2}	{0} × {1} · 60 fps · {2}	{0} × {1} · 60 fps · {2}	{0} × {1} · 60 fps · {2}	{0} × {1} · 60 fps · {2}
+saveVideo	動画の保存	Save video	동영상 저장	保存视频	儲存影片
+aviFilter	AVI 動画 (*.avi)|*.avi	AVI video (*.avi)|*.avi	AVI 동영상 (*.avi)|*.avi	AVI 视频 (*.avi)|*.avi	AVI 影片 (*.avi)|*.avi
+mp4Filter	MP4 動画 (*.mp4)|*.mp4	MP4 video (*.mp4)|*.mp4	MP4 동영상 (*.mp4)|*.mp4	MP4 视频 (*.mp4)|*.mp4	MP4 影片 (*.mp4)|*.mp4
+extensionRequired	拡張子 {0} のファイル名を指定してください。	Use a filename ending in {0}.	확장자가 {0}인 파일 이름을 사용하세요.	请使用以 {0} 结尾的文件名。	請使用以 {0} 結尾的檔名。
+exportingFile	{0} を書き出し中…	Exporting {0}…	{0} 내보내는 중…	正在导出 {0}…	正在匯出 {0}…
+exportProgress	書き出し中 · {0}/{1} フレーム	Exporting · {0}/{1} frames	내보내는 중 · {0}/{1} 프레임	正在导出 · {0}/{1} 帧	正在匯出 · {0}/{1} 幀
+exported	書き出しました · {0}	Exported · {0}	내보냈습니다 · {0}	已导出 · {0}	已匯出 · {0}
+exportCancelled	書き出しをキャンセルしました。	Export cancelled.	내보내기를 취소했습니다.	已取消导出。	已取消匯出。
+cancelExport	書き出しをキャンセル	Cancel export	내보내기 취소	取消导出	取消匯出
+cancellingExport	書き出しをキャンセル中…	Cancelling export…	내보내기를 취소하는 중…	正在取消导出…	正在取消匯出…
+exportFailed	書き出しに失敗しました · {0}	Export failed · {0}	내보내지 못했습니다 · {0}	导出失败 · {0}	匯出失敗 · {0}
+Width and height must be even numbers from 16 to 8192.	幅と高さは 16～8192 の偶数を指定してください。	Width and height must be even numbers from 16 to 8192.	너비와 높이는 16~8192 사이의 짝수여야 합니다.	宽高均须为 16–8192 之间的偶数。	寬高均須為 16–8192 之間的偶數。
+Video and audio durations do not match.	映像と音声の長さが一致しません。	Video and audio durations do not match.	영상과 오디오의 길이가 일치하지 않습니다.	画面与音轨时长不一致。	畫面與音軌長度不一致。
+FFmpeg encoding failed.	FFmpeg でエンコードできませんでした。	FFmpeg encoding failed.	FFmpeg 인코딩에 실패했습니다.	FFmpeg 编码失败。	FFmpeg 編碼失敗。
+Windows media components are unavailable. Select AVI or configure FFmpeg.	Windows のメディア機能が利用できません。AVI を選択するか、FFmpeg を設定してください。	Windows media components are unavailable. Select AVI or configure FFmpeg.	Windows 미디어 구성 요소를 사용할 수 없습니다. AVI를 선택하거나 FFmpeg를 설정하세요.	Windows 媒体组件不可用。请选择 AVI 或配置 FFmpeg。	Windows 媒體元件無法使用。請選擇 AVI 或設定 FFmpeg。
+Windows could not encode {0} × {1} at 60 fps ({2:X8}). Try another resolution, AVI, or FFmpeg.	Windows で {0} × {1}、60 fps をエンコードできません（{2:X8}）。解像度を変更するか、AVI または FFmpeg をお試しください。	Windows could not encode {0} × {1} at 60 fps ({2:X8}). Try another resolution, AVI, or FFmpeg.	Windows에서 {0} × {1}, 60 fps 인코딩에 실패했습니다 ({2:X8}). 다른 해상도, AVI 또는 FFmpeg를 사용하세요.	Windows 无法编码 {0} × {1}、60 fps（{2:X8}）。请尝试其他分辨率、AVI 或 FFmpeg。	Windows 無法編碼 {0} × {1}、60 fps（{2:X8}）。請嘗試其他解析度、AVI 或 FFmpeg。
+invalidDataFolder	namecolor_10.bin または step_up_4～step_up_9 が見つかりません。演出データが入ったゲームフォルダーを選択してください。	namecolor_10.bin or step_up_4 through step_up_9 was not found. Choose a game folder with performance assets.	namecolor_10.bin 또는 step_up_4~step_up_9를 찾을 수 없습니다. 연출 리소스가 있는 게임 폴더를 선택하세요.	未找到 namecolor_10.bin 或 step_up_4 至 step_up_9。请选择含演出资源的游戏数据目录。	找不到 namecolor_10.bin 或 step_up_4 至 step_up_9。請選擇含演出資源的遊戲資料夾。
+missingCue	VA3 の音色 {0} が見つかりません。	VA3 cue {0} is missing.	VA3 음원 {0}이 없습니다.	VA3 缺少演出音色 {0}。	VA3 缺少演出音色 {0}。
+windowsAudioError	Windows の音声出力エラー（{0}）。	Windows audio output error ({0}).	Windows 오디오 출력 오류 ({0}).	Windows 音频输出错误（{0}）。	Windows 音訊輸出錯誤（{0}）。
+badAepKeys	AEP キーフレームテーブルが無効です。	Invalid AEP keyframe table.	AEP 키프레임 표가 올바르지 않습니다.	AEP 关键帧表无效。	AEP 關鍵幀表無效。
+badAepKey	AEP キーフレームの値が無効です。	Invalid AEP keyframe value.	AEP 키프레임 값이 올바르지 않습니다.	AEP 关键帧数值无效。	AEP 關鍵幀數值無效。
+badAepOffset	AEP ファイルのオフセットが無効です。	Invalid offset in the AEP file.	AEP 파일의 오프셋이 올바르지 않습니다.	AEP 文件内偏移无效。	AEP 檔案內偏移無效。
+badAepTree	AEP のレイヤー階層が無効です。	Invalid AEP layer hierarchy.	AEP 레이어 계층이 올바르지 않습니다.	AEP 层级异常。	AEP 階層異常。
+badScene	この Skill 演出の解像度またはルートレイヤーには対応していません。	The Skill scene resolution or root layer is unsupported.	Skill 연출의 해상도 또는 루트 레이어가 지원되지 않습니다.	游戏的 Skill 演出分辨率或根层不受支持。	遊戲的 Skill 演出解析度或根圖層不受支援。
+badCharacters	tex_mychara にキャラクター画像の組がありません。	No matching character texture pairs in tex_mychara.	tex_mychara에서 캐릭터 텍스처 쌍을 찾을 수 없습니다.	tex_mychara 纹理包中没有找到成对的人物图。	tex_mychara 紋理套件中找不到成對的角色圖。
+missingTexture	テクスチャ {0} が見つかりません。	Game texture {0} is missing.	게임 텍스처 {0}이 없습니다.	游戏纹理缺少 {0}。	遊戲缺少紋理 {0}。
+badLegacyScene	sup_top のルートレイヤーが無効です。	Invalid sup_top root layer.	sup_top 루트 레이어가 올바르지 않습니다.	sup_top 根层无效。	sup_top 根圖層無效。
+badAdpcm	ADPCM の形式またはデータ範囲が無効です。	Invalid ADPCM format or data range.	ADPCM 형식 또는 데이터 범위가 올바르지 않습니다.	ADPCM 格式或数据范围错误。	ADPCM 格式或資料範圍錯誤。
+badBgm	BGM ヘッダーを認識できません。	Unrecognized BGM header.	BGM 헤더를 인식할 수 없습니다.	无法识别 BGM 头。	無法識別 BGM 標頭。
+badVa3	VA3 サウンドバンクを認識できません。	Unrecognized VA3 sound bank.	VA3 사운드 뱅크를 인식할 수 없습니다.	无法识别 VA3 音色包。	無法識別 VA3 音色套件。
+badVa3Index	VA3 インデックスの長さが無効です。	Invalid VA3 index length.	VA3 인덱스 길이가 올바르지 않습니다.	VA3 音色索引长度错误。	VA3 音色索引長度錯誤。
+badSample	音色 {0} のデータ範囲またはビット深度が無効です。	Invalid data range or bit depth for sample {0}.	음원 {0}의 데이터 범위 또는 비트 깊이가 올바르지 않습니다.	音色 {0} 的数据范围或位深错误。	音色 {0} 的資料範圍或位元深度錯誤。
+badTexPack	無効なテクスチャパック · {0}	Invalid texture pack · {0}	잘못된 텍스처 팩 · {0}	无效纹理包 · {0}	無效的紋理套件 · {0}
+badTexCropTable	テクスチャパックに切り出しテーブルがありません。	The texture pack has no crop table.	텍스처 팩에 자르기 표가 없습니다.	纹理包缺少裁切表。	紋理套件缺少裁切表。
+badTexNames	テクスチャ名のテーブルが無効です。	Invalid texture name table.	텍스처 이름 표가 올바르지 않습니다.	纹理名称表无效。	紋理名稱表無效。
+badTexName	テクスチャ名が無効です。	Invalid texture name.	텍스처 이름이 올바르지 않습니다.	纹理名称无效。	紋理名稱無效。
+badTexNameIndex	テクスチャ名のインデックスが無効です。	Invalid texture name index.	텍스처 이름 인덱스가 올바르지 않습니다.	纹理名称索引无效。	紋理名稱索引無效。
+badTexIndex	テクスチャのインデックスが無効です。	Invalid texture index.	텍스처 인덱스가 올바르지 않습니다.	纹理索引无效。	紋理索引無效。
+badTexCrop	無効な切り出し領域 · {0}	Invalid crop region · {0}	잘못된 자르기 영역 · {0}	裁切区域无效 · {0}	裁切區域無效 · {0}
+badTexLength	テクスチャの圧縮データの長さが無効です。	Invalid compressed texture length.	압축 텍스처 길이가 올바르지 않습니다.	纹理压缩长度无效。	紋理壓縮長度無效。
+shortTexStream	圧縮テクスチャが途中で終わっています。	The compressed texture ended early.	압축 텍스처가 예상보다 일찍 끝났습니다.	纹理压缩流提前结束。	紋理壓縮串流提早結束。
+badTexData	テクスチャデータを認識できません。	Unrecognized texture data.	텍스처 데이터를 인식할 수 없습니다.	无法识别纹理数据。	無法識別紋理資料。
+badTexSize	テクスチャの寸法が無効です。	Invalid texture dimensions.	텍스처 크기가 올바르지 않습니다.	纹理尺寸无效。	紋理尺寸無效。
+shortRgb24	RGB24 テクスチャの長さが無効です。	Invalid RGB24 texture length.	RGB24 텍스처 길이가 올바르지 않습니다.	RGB24 纹理长度无效。	RGB24 紋理長度無效。
+badTexFormat	未対応のテクスチャ形式 · {0:X2}	Unsupported texture format · {0:X2}	지원되지 않는 텍스처 형식 · {0:X2}	不支持的纹理格式 · {0:X2}	不支援的紋理格式 · {0:X2}
